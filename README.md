@@ -1,6 +1,4 @@
-# Erick Gustavo
-
-**DevOps · Desenvolvimento Full Stack · IoT**
+![Erick Gustavo: DevOps, Full Stack e IoT](banner.png)
 
 Técnico em Desenvolvimento de Sistemas, com formação em DevOps pela FAP/Aponti. Desenvolvo sistemas para escolas e empresas, da aplicação à infraestrutura.
 
